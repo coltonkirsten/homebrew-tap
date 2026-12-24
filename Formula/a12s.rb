@@ -5,21 +5,21 @@
 class A12s < Formula
   desc "Agent computers on Docker, declared in one Fleet file"
   homepage "https://github.com/coltonkirsten/a12s"
-  version "0.14.2"
+  version "0.14.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/coltonkirsten/a12s/releases/download/v0.14.2/a12s_0.14.2_darwin_amd64.tar.gz"
-      sha256 "836d1b8fedf2b2b0639801a52a7248fd4fa271f7478bf9920ab570ad9fd58453"
+      url "https://github.com/coltonkirsten/a12s/releases/download/v0.14.3/a12s_0.14.3_darwin_amd64.tar.gz"
+      sha256 "a4ef9d177a73ca475bba9b6e6368c8ddec03b66a368a38e092fb7a2189357e1e"
 
       define_method(:install) do
         bin.install "a12s"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/coltonkirsten/a12s/releases/download/v0.14.2/a12s_0.14.2_darwin_arm64.tar.gz"
-      sha256 "7e4d759ddc1ebc3cd18e148be8b55f905a2d1a697e8915ecb8b2522dae7ba437"
+      url "https://github.com/coltonkirsten/a12s/releases/download/v0.14.3/a12s_0.14.3_darwin_arm64.tar.gz"
+      sha256 "1ba984919718f3199ff0253932016a113159fec02521e5d0064db62a3ab93049"
 
       define_method(:install) do
         bin.install "a12s"
@@ -29,15 +29,15 @@ class A12s < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/coltonkirsten/a12s/releases/download/v0.14.2/a12s_0.14.2_linux_amd64.tar.gz"
-      sha256 "2dc368cfed1836b42f0e3e8793a23d681ac95c9b88ae59f2772b68b1c7b4779d"
+      url "https://github.com/coltonkirsten/a12s/releases/download/v0.14.3/a12s_0.14.3_linux_amd64.tar.gz"
+      sha256 "d698648df83e34453d178ddf60c95ea98eec52d28aa279c2a65c1fd8cd23d399"
       define_method(:install) do
         bin.install "a12s"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/coltonkirsten/a12s/releases/download/v0.14.2/a12s_0.14.2_linux_arm64.tar.gz"
-      sha256 "6cc647d9da5907a24298defa0adaade18d86c6d5fffaedf8db47250343a17f11"
+      url "https://github.com/coltonkirsten/a12s/releases/download/v0.14.3/a12s_0.14.3_linux_arm64.tar.gz"
+      sha256 "8fe02ca292c4228eddce9a0780f7006372ba62089c88baa02561d2d97f06fd96"
       define_method(:install) do
         bin.install "a12s"
       end
